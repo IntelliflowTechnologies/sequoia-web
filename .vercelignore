@@ -1,0 +1,5 @@
+# Vercel ignores node_modules and .git by default
+# Exclude dev-only files
+.env.local
+*.log
+.DS_Store
